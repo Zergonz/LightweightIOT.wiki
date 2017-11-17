@@ -9,6 +9,7 @@ Welcome to the LightweightIOT wiki!
 
 
 **Authentication ideas**
+
 Write down ideas on how authentication would be possible between Arduino and any IOS device.
 Keep in mind that IoT devices often don't have an interface and especially not a keyboard so the classic username/password is not an option.
 
@@ -19,10 +20,13 @@ You can add IOT devices in various ways, eg. give the instruction to turn the Io
 The Arduino will then add the device to its whitelist.
 
 **List of IoT devices**
+
 Create a list of IoT devices we could use for testing.
 
 **Questions**
+
 Questions regarding the project that needs to be answered by either a professor or the client.
 
 _Question 1_
+
 What data do you want the data analytics graphs to display?
