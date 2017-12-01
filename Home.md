@@ -19,6 +19,9 @@ create a classic webpage login for the Arduino. Once logged in it will take you 
 You can add IOT devices in various ways, eg. give the instruction to turn the IoT device on and off within 30 seconds.
 The Arduino will then add the device to its whitelist.
 
+Have a look at https://www.xively.com/
+
+
 **2. List of IoT devices**
 
 Create a list of IoT devices we could use for testing.
