@@ -21,7 +21,7 @@ The Arduino will then add the device to its whitelist.
 
 Have a look at https://www.xively.com/
 
-For using SSH on IoT devices have a look at cURL.
+For using SSH on IoT devices have a look at cURL.https://www.arduino.cc/en/Tutorial/LinuxCLI
 
 
 **2. List of IoT devices**
